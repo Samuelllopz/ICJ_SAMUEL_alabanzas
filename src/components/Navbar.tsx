@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { BookOpen, ArrowLeft, Sun, Moon, ShieldCheck, LogOut, User } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { useAuth } from '../context/AuthContext';
-import { MULTIMEDIA_HOME_URL } from '../lib/supabaseClient';
+import { getMultimediaReturnUrl } from '../lib/supabaseClient';
 import LoginModal from './LoginModal';
 import './Navbar.css';
 
@@ -29,7 +29,7 @@ const Navbar: React.FC = () => {
 
           <div className="alabanzas-nav-actions">
             <a
-              href={MULTIMEDIA_HOME_URL}
+              href={getMultimediaReturnUrl()}
               className="btn-back-multimedia"
               title="Ir al sitio principal de ICJ Multimedia"
             >
