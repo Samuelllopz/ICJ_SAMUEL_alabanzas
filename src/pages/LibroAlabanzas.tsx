@@ -11,8 +11,6 @@ import {
   Pencil,
   Trash2,
   Eye,
-  FileText,
-  Sparkles,
   BookOpen,
   X,
 } from 'lucide-react';
@@ -109,9 +107,14 @@ const LibroAlabanzas: React.FC = () => {
                 : ytMap[String(item.id)] || '',
             esPersonalizada: true,
           }));
-          setCanciones(mapeadas);
+          const titulosNube = new Set(mapeadas.map((c) => normalizeSearchText(c.titulo)));
+          const combinadas = [
+            ...mapeadas,
+            ...repertorioBase.filter((b) => !titulosNube.has(normalizeSearchText(b.titulo))),
+          ];
+          setCanciones(combinadas);
           setCancionSeleccionada((prev) =>
-            prev ? mapeadas.find((c) => c.id === prev.id) ?? mapeadas[0] : mapeadas[0]
+            prev ? combinadas.find((c) => c.id === prev.id) ?? combinadas[0] : combinadas[0]
           );
           setUsandoSupabase(true);
           setCargando(false);
@@ -164,9 +167,9 @@ const LibroAlabanzas: React.FC = () => {
     });
   }, [canciones, busqueda, filtroCategoria]);
 
-  const estrofasActuales = useMemo(() => {
-    if (!cancionSeleccionada) return [];
-    return parseEstrofas(cancionSeleccionada.letra, incluirEtiquetas);
+  const letraLimpia = useMemo(() => {
+    if (!cancionSeleccionada) return '';
+    return parseEstrofas(cancionSeleccionada.letra, incluirEtiquetas).join('\n\n');
   }, [cancionSeleccionada, incluirEtiquetas]);
 
   const handleCopiarProPresenter = async () => {
@@ -598,34 +601,17 @@ const LibroAlabanzas: React.FC = () => {
                 </div>
               </div>
 
-              {/* Cuerpo de la Letra por Estrofas / Diapositivas */}
+              {/* Letra limpia y continua estilo Google (sin etiquetas ni tarjetas) */}
               <div className="lyrics-container">
-                <div className="lyrics-info-strip">
-                  <FileText size={15} />
-                  <span>
-                    {estrofasActuales.length}{' '}
-                    {estrofasActuales.length === 1 ? 'estrofa / diapositiva' : 'estrofas / diapositivas'}{' '}
-                    listas para importar (1 línea en blanco entre cada bloque)
-                  </span>
+                <div
+                  className={`google-lyrics-sheet ${
+                    vistaProPresenter ? 'uppercase-mode' : ''
+                  }`}
+                >
+                  {vistaProPresenter
+                    ? formatForProPresenter(cancionSeleccionada.letra, incluirEtiquetas)
+                    : letraLimpia}
                 </div>
-
-                {vistaProPresenter ? (
-                  <pre className="propresenter-preview-box">
-                    {formatForProPresenter(cancionSeleccionada.letra, incluirEtiquetas)}
-                  </pre>
-                ) : (
-                  <div className="stanzas-grid">
-                    {estrofasActuales.map((estrofa, idx) => (
-                      <div key={idx} className="stanza-card">
-                        <div className="stanza-label">
-                          <Sparkles size={12} />
-                          <span>Diapositiva {idx + 1}</span>
-                        </div>
-                        <p className="stanza-text">{estrofa}</p>
-                      </div>
-                    ))}
-                  </div>
-                )}
               </div>
             </>
           ) : (
