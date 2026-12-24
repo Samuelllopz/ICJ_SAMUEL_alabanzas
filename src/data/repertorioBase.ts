@@ -2,594 +2,12 @@ import type { Cancion } from '../types/cancion';
 
 export const repertorioBase: Cancion[] = [
   {
-    id: 'base-1',
-    titulo: 'La Bondad de Dios',
-    artista: 'Bethel Music / Jenn Johnson',
-    tono: 'G (Sol Mayor)',
-    tiempo: '68 BPM - 4/4',
-    categoria: 'Adoración',
-    youtube_url: 'https://www.youtube.com/watch?v=9f-B8fN9X4E',
-    letra: `Te amo, Dios
-Tu misericordia nunca me falla
-Todos mis días
-He estado en Tus manos
-Desde el momento en que despierto
-Hasta que pongo mi cabeza a descansar
-Cantaré de la bondad de Dios
-
-Toda mi vida has sido fiel
-Toda mi vida has sido tan, tan bueno
-Con cada aliento que pueda respirar
-Cantaré de la bondad de Dios
-
-Tu bondad me sigue, me sigue a donde voy
-Tu bondad me sigue, me sigue a donde voy
-Con mi vida rindo honor, me entrego a Ti, Señor
-Tu bondad me sigue, me sigue a donde voy`,
-  },
-  {
-    id: 'base-2',
-    titulo: 'Grande y Fuerte',
-    artista: 'Miel San Marcos',
-    tono: 'Em (Mi Menor)',
-    tiempo: '132 BPM - 4/4',
-    categoria: 'Júbilo',
-    youtube_url: 'https://www.youtube.com/watch?v=1Y7N4P7bL0A',
-    letra: `Grande y fuerte es nuestro Dios
-Grande y fuerte es nuestro Dios
-
-Vestido en majestad
-Coronado con poder
-Digno de toda gloria
-Grande y fuerte es nuestro Dios
-
-Cantad al Señor un cántico nuevo
-Porque ha hecho maravillas
-Levantemos la voz con alegría
-Grande y fuerte es nuestro Dios`,
-  },
-  {
-    id: 'base-3',
-    titulo: 'Hermoso Nombre',
-    artista: 'Hillsong Worship',
-    tono: 'D (Re Mayor)',
-    tiempo: '68 BPM - 4/4',
-    categoria: 'Adoración',
-    youtube_url: 'https://www.youtube.com/watch?v=nQWFzMvCfLE',
-    letra: `Tú fuiste el Verbo en el principio
-Unigénito de Dios
-El misterio de Tu gloria
-Revelado en Su amor
-
-Cuán hermoso Su nombre es
-Cuán hermoso Su nombre es
-El nombre de Jesús mi Rey
-Cuán hermoso Su nombre es
-Nada se iguala a Él
-Cuán hermoso Su nombre es
-El nombre de Jesús`,
-  },
-  {
-    id: 'base-4',
-    titulo: 'Way Maker (Aquí Estás)',
-    artista: 'Sinach / Priscilla Bueno',
-    tono: 'E (Mi Mayor)',
-    tiempo: '68 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Aquí estás, te vemos mover
-Te adoraré, te adoraré
-Aquí estás, obrando en mí
-Te adoraré, te adoraré
-
-Milagroso, abres camino
-Cumples promesas, luz en tinieblas
-Mi Dios, así eres Tú
-
-Aunque no pueda ver, estás obrando
-Aunque no pueda ver, estás obrando
-Siempre estás, siempre estás obrando
-Siempre estás, siempre estás obrando`,
-  },
-  {
-    id: 'base-5',
-    titulo: 'Cuán Grande Es Dios',
-    artista: 'En Espíritu y en Verdad',
-    tono: 'G (Sol Mayor)',
-    tiempo: '74 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `El esplendor de un Rey, vestido en majestad
-La tierra alegre está, la tierra alegre está
-Cubierto está de luz, venció a la oscuridad
-Y tiembla a Su voz, y tiembla a Su voz
-
-Cuán grande es Dios, cántale cuán grande es Dios
-Y todos lo verán, cuán grande es Dios
-
-Día a día Él está, y el tiempo está en Él
-Principio y el fin, principio y el fin
-La Trinidad en Dios, el Padre, Hijo, Espíritu
-Cordero y el León, Cordero y el León
-
-Tu nombre sobre todo es
-Eres digno de alabar
-Y mi ser dirá cuán grande es Dios`,
-  },
-  {
-    id: 'base-6',
-    titulo: 'Bueno Es Dios',
-    artista: 'Don Moen / Danilo Montero',
-    tono: 'D (Re Mayor)',
-    tiempo: '78 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Bueno es Dios, siempre fiel
-Puso un canto nuevo en mi corazón
-Bueno es Dios, siempre fiel
-En la oscuridad brillará Su amor
-Bueno es Dios, bueno es Dios
-Siempre fiel
-
-Si tú vas por el valle
-Y hay sombras alrededor
-Di adiós al temor, pues seguro en Él estás
-Prometió nunca dejarte ni abandonarte
-Y Él no mentirá`,
-  },
-  {
-    id: 'base-7',
-    titulo: 'Renuévame',
-    artista: 'Marcos Witt',
-    tono: 'D (Re Mayor)',
-    tiempo: '66 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Renuévame, Señor Jesús
-Ya no quiero ser igual
-Renuévame, Señor Jesús
-Pon en mí Tu corazón
-
-Porque todo lo que hay dentro de mí
-Necesita ser cambiado, Señor
-Porque todo lo que hay dentro de mi corazón
-Necesita más de Ti`,
-  },
-  {
-    id: 'base-8',
-    titulo: 'Temprano Yo Te Buscaré',
-    artista: 'Marcos Witt',
-    tono: 'G (Sol Mayor)',
-    tiempo: '65 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Temprano yo te buscaré
-De madrugada yo me acercaré a Ti
-Mi alma te anhela y tiene sed
-Para ver Tu gloria y Tu poder
-
-Mi socorro has sido Tú
-En la sombra de Tus alas yo me gozaré
-Mi alma está apegada a Ti
-Porque Tu diestra me ha sostenido
-Oh, Tu diestra me ha sostenido`,
-  },
-  {
-    id: 'base-9',
-    titulo: 'Gracias',
-    artista: 'Marcos Witt',
-    tono: 'Em (Mi Menor)',
-    tiempo: '70 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Me has tomado en Tus brazos
-Y me has dado salvación
-De Tu amor has derramado en mi corazón
-No sabré agradecerte
-Lo que has hecho por mí
-Solo puedo darte ahora mi canción
-
-Gracias, gracias Señor
-Gracias mi Señor Jesús
-Gracias, muchas gracias Señor
-Gracias mi Señor Jesús
-
-En la cruz diste Tu vida
-Entregaste todo allí
-Vida eterna regalaste al morir
-Por Tu sangre tengo entrada
-Ante el trono celestial
-Puedo entrar confiadamente ante Ti`,
-  },
-  {
-    id: 'base-10',
-    titulo: 'Cuan Bello Es El Señor',
-    artista: 'Marcos Witt',
-    tono: 'D (Re Mayor)',
-    tiempo: '64 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Cuán bello es el Señor
-Cuán hermoso es el Señor
-Cuán bello es el Señor
-Hoy le quiero adorar
-
-La belleza de mi Señor
-Nunca se agotará
-La hermosura de mi Señor
-Siempre resplandecerá`,
-  },
-  {
-    id: 'base-11',
-    titulo: 'Al Estar Aquí',
-    artista: 'Danilo Montero',
-    tono: 'E (Mi Mayor)',
-    tiempo: '66 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Al estar en la presencia de Tu divinidad
-Y al contemplar la hermosura de Tu santidad
-Mi espíritu se alegra en Tu majestad
-Te adoro a Ti, te adoro a Ti
-
-Cuando veo la grandeza de Tu dulce amor
-Y compruebo la pureza de Tu corazón
-Mi espíritu se alegra en Tu majestad
-Te adoro a Ti, te adoro a Ti
-
-Y al estar aquí, delante de Ti te adoraré
-Postrado ante Ti, mi corazón te adora oh Dios
-Y siempre quiero estar para adorar y contemplar Tu santidad
-Te adoro a Ti Señor, te adoro a Ti`,
-  },
-  {
-    id: 'base-12',
-    titulo: 'Tu Fidelidad',
-    artista: 'Marcos Witt',
-    tono: 'D (Re Mayor)',
-    tiempo: '64 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Tu fidelidad es grande
-Tu fidelidad incomparable es
-Nadie como Tú, bendito Dios
-Grande es Tu fidelidad`,
-  },
-  {
-    id: 'base-13',
-    titulo: 'A Ti El Alfa y La Omega',
-    artista: 'En Espíritu y en Verdad',
-    tono: 'E (Mi Mayor)',
-    tiempo: '72 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `A Ti el Alfa y la Omega
-El Principio y el Fin
-Y el Gran Yo Soy me rindo
-
-A Ti el Todopoderoso
-El que es y que será
-Y el Gran Yo Soy me entrego
-
-Yo quiero que gobiernes mi vida
-Me doy en sacrificio a Ti
-Yo quiero que Tú ordenes mi caminar
-Que siempre viva en Tu voluntad`,
-  },
-  {
-    id: 'base-14',
-    titulo: 'Digno Es El Señor',
-    artista: 'Marcela Gándara',
-    tono: 'G (Sol Mayor)',
-    tiempo: '68 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Gracias por la cruz, Dios
-Por el precio que pagaste allí
-Llevaste mi pecado y mi dolor
-Tu amor me dio una nueva vida hoy
-
-Gracias por Tu amor, Dios
-Por las manos que clavaron allí
-Me has lavado, me has traído cerca de Ti
-Hoy me rindo ante Tu trono, Rey
-
-Digno es el Señor
-En Su trono está
-Hoy te coronamos Rey
-Y reinas con poder
-Altísimo Señor
-Jesús, Hijo de Dios
-El amado del cielo en la cruz murió
-Digno es el Señor`,
-  },
-  {
-    id: 'base-15',
-    titulo: 'Dios Incomparable',
-    artista: 'Generación 12',
-    tono: 'B (Si Mayor)',
-    tiempo: '74 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Dios de mi corazón
-En Ti encontré mi salvación
-Tu gloria y majestad
-Quiero siempre contemplar
-
-Tú eres mi adoración
-Y mi eterna canción
-Todo mi interior
-Es cautivado por Tu amor
-
-Eres Dios eterno
-Solo Tú eres bueno
-Dios incomparable eres Tú
-Nunca me separaré
-De Tu gran amor
-Eres mi Señor, mi Salvador`,
-  },
-  {
-    id: 'base-16',
-    titulo: 'Yo Te Busco',
-    artista: 'Marcos Witt',
-    tono: 'D (Re Mayor)',
-    tiempo: '68 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Yo te busco, yo te busco
-Con fuego en mi corazón
-Yo te busco, yo te busco
-Recibe mi adoración
-
-Te anhelo, te necesito
-Te amo más que a mi ser`,
-  },
-  {
-    id: 'base-17',
-    titulo: 'Hay Libertad',
-    artista: 'Art Aguilera / La IBI',
-    tono: 'Am (La Menor)',
-    tiempo: '128 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Hoy puedo danzar con libertad
-Porque soy Su hijo
-Porque soy Su hijo
-
-Hoy puedo danzar con libertad
-Porque soy amado
-Porque soy amado
-
-Podemos sentir Tu gozo
-Podemos sentir Tu río
-Hay sanidad en las aguas
-Queremos danzar
-
-Hay libertad en la casa de Dios
-Hay libertad en la casa de Dios
-Hay libertad, hay libertad`,
-  },
-  {
-    id: 'base-18',
-    titulo: 'No Hay Lugar Más Alto',
-    artista: 'Miel San Marcos',
-    tono: 'A (La Mayor)',
-    tiempo: '68 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `A Tus pies arde mi corazón
-A Tus pies entrego lo que soy
-Ese lugar de mi seguridad
-Donde nadie me puede señalar
-
-Me perdonaste, me acercaste a Tu presencia
-Me levantaste, hoy me postro a adorarte
-
-No hay lugar más alto, más grande
-Que estar a Tus pies, que estar a Tus pies
-Y aquí permaneceré, postrado a Tus pies
-Y aquí permaneceré, a los pies de Cristo`,
-  },
-  {
-    id: 'base-19',
-    titulo: 'Remolineando',
-    artista: 'Fiet / Julio Melgar',
-    tono: 'Em (Mi Menor)',
-    tiempo: '136 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Hay muchas formas de alabar Tu nombre
-Y de exaltarte, oh Jehová
-Hay muchas formas de magnificarte
-Pero ahora lo haré así
-
-Sacó mi vida del anonimato
-Me dio corona y vestido real
-Así es Jehová que exalta al pequeño
-Por causa de Él yo me haré más vil
-
-Remolineando, remolineando
-Celebraré a Jehová
-Remolineando, remolineando
-Me haré más vil por causa de Jehová`,
-  },
-  {
-    id: 'base-20',
-    titulo: 'Te Doy Gloria',
-    artista: 'En Espíritu y en Verdad',
-    tono: 'C (Do Mayor)',
-    tiempo: '122 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Cuán hermoso eres Jesús
-Son Tus palabras, es Tu amor
-Cuán glorioso eres Jesús
-Es Tu poder, fue Tu cruz
-La que me salvó, me rescató
-Un momento allí nos dio libertad
-
-Te doy gloria, gloria
-Te doy gloria, gloria
-Te doy gloria, gloria
-A Ti Jesús
-
-Con una corona de espinos
-Te hiciste Rey por siempre`,
-  },
-  {
-    id: 'base-21',
-    titulo: 'El Señor Es Mi Pastor',
-    artista: 'Danilo Montero',
-    tono: 'G (Sol Mayor)',
-    tiempo: '72 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `El Señor es mi pastor
-Nada me faltará
-El Señor es mi pastor
-En pastos delicados Él me hará descansar
-
-Junto a aguas de reposo me pastoreará
-Confortará mi alma
-Me guiará por sendas de justicia
-Por amor de Su nombre`,
-  },
-  {
-    id: 'base-22',
-    titulo: 'Eres Todopoderoso',
-    artista: 'Rojo / Danilo Montero',
-    tono: 'Bm (Si Menor)',
-    tiempo: '130 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `La única razón de mi adoración
-Eres Tú mi Jesús
-El único motivo para vivir
-Eres Tú mi Señor
-
-Mi única verdad está en Ti
-Eres mi luz y mi salvación
-Mi único amor eres Tú Señor
-Y por siempre te alabaré
-
-Tú eres Todopoderoso
-Eres grande y majestuoso
-Eres fuerte, invencible
-Y no hay nadie como Tú`,
-  },
-  {
-    id: 'base-23',
-    titulo: 'Hosanna',
-    artista: 'Marco Barrientos',
-    tono: 'Bm (Si Menor)',
-    tiempo: '134 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Levantamos un clamor por sanidad y redención
-Muéstranos lo que Tú ves, los secretos de Tu corazón
-Un pueblo unido pide hoy Tu libertad y salvación
-Ármanos con Tu valor, lo que deseamos es revolución
-
-Que el cielo se parta en dos, inúndanos
-En el desierto broten ríos, vida sopla hoy
-
-Hosanna al Rey de salvación
-Hosanna al Dios Altísimo
-Hosanna, Jesucristo, Jesucristo es Rey`,
-  },
-  {
-    id: 'base-24',
-    titulo: 'Los Muros Caen',
-    artista: 'Miel San Marcos',
-    tono: 'Em (Mi Menor)',
-    tiempo: '136 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Cuando le canto, la tierra se estremece
-Los muros se derrumban ante Él
-Cuando le adoro, las cadenas se rompen
-Su nombre es sobre todo nombre
-
-Los muros caen, los muros caen
-Y con ellos las cadenas
-Los muros caen, los muros caen
-Se derrumban fortalezas
-
-El Señor entregó en mis manos Jericó
-Grita: ¡Hey! Toca la trompeta`,
-  },
-  {
-    id: 'base-25',
-    titulo: 'Danzando',
-    artista: 'Gateway Worship / Christine D’Clario',
-    tono: 'C (Do Mayor)',
-    tiempo: '126 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Tu palabra dice que aunque pase por el fuego
-No me quemaré
-Y si paso por las aguas no me ahogaré
-Aunque haya oscuridad, con fe caminaré
-Pues Tú siempre vas conmigo
-
-No temeré, no me rendiré
-Tu promesa permanece fiel
-Tú estás aquí, obrando en mí
-Y en medio de la prueba danzaré
-
-Danzando en cada temporada
-Danzando en Tu amor que nunca falla`,
-  },
-  {
-    id: 'base-26',
-    titulo: 'Me Gozaré',
-    artista: 'Juan Carlos Alvarado',
-    tono: 'Em (Mi Menor)',
-    tiempo: '138 BPM - 4/4',
-    categoria: 'Júbilo',
-    letra: `Me gozaré, me alegraré
-Y cantaré al Señor
-Porque han llegado las bodas
-Del Cordero de Dios
-
-Y a Su esposa se le ha concedido
-Que se vista de lino fino
-Lino limpio y resplandeciente
-Para recibir al Rey`,
-  },
-  {
-    id: 'base-27',
-    titulo: 'Alaba a Dios',
-    artista: 'Danny Berríos',
-    tono: 'G (Sol Mayor)',
-    tiempo: '76 BPM - 4/4',
-    categoria: 'Especial',
-    letra: `Dios no rechaza oración
-Oración es alimento
-Nunca vi un justo sin respuesta
-O quedar en sufrimiento
-
-Basta solamente esperar
-Lo que Dios irá a hacer
-Cuando Él levanta Sus manos
-Es hora de vencer
-
-Oh, alaba, simplemente alaba
-Estás llorando, alaba
-En la prueba, alaba
-Estás sufriendo, alaba
-No importa, alaba
-Tu alabanza Él escuchará`,
-  },
-  {
-    id: 'base-28',
-    titulo: 'Perfume a Tus Pies',
-    artista: 'En Espíritu y en Verdad',
-    tono: 'E (Mi Mayor)',
-    tiempo: '70 BPM - 4/4',
-    categoria: 'Especial',
-    letra: `Cuando pienso en Tu amor y en Tu fidelidad
-No puedo hacer más que postrarme y adorar
-Y cuando pienso en cómo he sido y hasta donde me has traído
-Me asombro de Ti
-
-Y no me quiero conformar
-He probado y quiero más
-
-Yo quiero enamorarme más de Ti
-Enséñame a amarte y a vivir
-Conforme a Tu justicia y Tu verdad
-Con mi vida quiero adorar
-
-Con todo lo que tengo y lo que soy
-Todo lo que he sido te lo doy
-Que mi vida sea para Ti como un perfume a Tus pies`,
-  },
-  {
-    id: 'base-29',
+    id: 'himno-1',
     titulo: 'Sublime Gracia',
-    artista: 'Himno Tradicional / En Espíritu y en Verdad',
+    artista: 'John Newton (Himno Tradicional)',
     tono: 'G (Sol Mayor)',
     tiempo: '68 BPM - 3/4',
-    categoria: 'Especial',
+    categoria: 'Adoración',
     letra: `Sublime gracia del Señor
 Que a un infeliz salvó
 Yo ciego fui, mas hoy veo ya
@@ -603,105 +21,677 @@ Cuando Él me transformó!
 En los peligros o aflicción
 Que yo he tenido aquí
 Su gracia siempre me libró
-Y me guiará feliz`,
+Y me guiará feliz
+
+Y cuando en Sion por siglos mil
+Brillando esté cual sol
+Yo cantaré por siempre allí
+Su amor que me salvó`,
   },
   {
-    id: 'base-30',
-    titulo: 'Cuán Grande Es Él',
-    artista: 'Himno Tradicional / Stuart K. Hine',
-    tono: 'A (La Mayor)',
-    tiempo: '66 BPM - 4/4',
-    categoria: 'Especial',
-    letra: `Señor mi Dios, al contemplar los cielos
-El firmamento y las estrellas mil
-Al oír Tu voz en los potentes truenos
-Y ver brillar el sol en su cenit
-
-Mi corazón entona la canción
-¡Cuán grande es Él! ¡Cuán grande es Él!
-Mi corazón entona la canción
-¡Cuán grande es Él! ¡Cuán grande es Él!
-
-Cuando el Señor me llame a Su presencia
-Al dulce hogar, al cielo de esplendor
-Le adoraré cantando la grandeza
-De Su poder y Su infinito amor`,
-  },
-  {
-    id: 'base-31',
-    titulo: 'Abre Mis Ojos Oh Cristo',
-    artista: 'Danilo Montero',
-    tono: 'E (Mi Mayor)',
-    tiempo: '112 BPM - 4/4',
-    categoria: 'Adoración',
-    letra: `Abre mis ojos oh Cristo
-Abre mis ojos te pido
-Yo quiero verte
-Yo quiero verte
-
-Y contemplar Tu majestad
-Y el resplandor de Tu gloria
-Derrama Tu amor y poder
-Cuando cantamos: Santo, Santo
-
-Santo, Santo, Santo
-Santo, Santo, Santo
-Santo, Santo, Santo
-Yo quiero verte`,
-  },
-  {
-    id: 'base-32',
-    titulo: 'La Niña de Tus Ojos',
-    artista: 'Daniel Calveti',
-    tono: 'C (Do Mayor)',
-    tiempo: '72 BPM - 4/4',
-    categoria: 'Especial',
-    letra: `Me viste a mí cuando nadie me vio
-Me amaste a mí cuando nadie me amó
-
-Y me diste nombre, yo soy Tu niña
-La niña de Tus ojos porque me amaste a mí
-
-Me amaste a mí, me amaste a mí
-Me amaste a mí, me amaste a mí
-
-Te amo más que a mi vida
-Te amo más que a mi vida
-Te amo más que a mi vida, más`,
-  },
-  {
-    id: 'base-33',
-    titulo: 'Cuan Gloriosa Será La Mañana',
-    artista: 'Himno Tradicional',
-    tono: 'G (Sol Mayor)',
+    id: 'himno-2',
+    titulo: 'Santo, Santo, Santo',
+    artista: 'Reginald Heber (Himno Tradicional)',
+    tono: 'D (Re Mayor)',
     tiempo: '76 BPM - 4/4',
-    categoria: 'Especial',
-    letra: `Cuán gloriosa será la mañana
-Cuando venga Jesús el Salvador
-Las naciones unidas como hermanas
-Bienvenida daremos al Señor
+    categoria: 'Adoración',
+    letra: `Santo, Santo, Santo, Señor Omnipotente
+Siempre el labio mío loores Te dará
+Santo, Santo, Santo, Te adoro reverente
+Dios en tres personas, bendita Trinidad
 
-No habrá necesidad de la luz el resplandor
-Ni el sol dará su luz ni tampoco su calor
-Allí llanto no habrá, ni tristeza ni dolor
-Porque entonces Jesús el Rey del cielo
-Para siempre será Consolador`,
+Santo, Santo, Santo, en numeroso coro
+Santos escogidos Te adoran sin cesar
+De alegría llenos y sus coronas de oro
+Rinden ante el trono y el cristalino mar
+
+Santo, Santo, Santo, la inmensa muchedumbre
+De ángeles que cumplen Tu santa voluntad
+Ante Ti se postra bañada de Tu lumbre
+Ante Ti que has sido, que eres y serás
+
+Santo, Santo, Santo, por más que estés velado
+E imposible sea Tu gloria contemplar
+Santo Tú eres solo y nada hay a Tu lado
+En poder perfecto, pureza y caridad
+
+Santo, Santo, Santo, la gloria de Tu nombre
+Vemos en Tus obras en cielo, tierra y mar
+Santo, Santo, Santo, Te adorará todo hombre
+Dios en tres personas, bendita Trinidad`,
   },
   {
-    id: 'base-34',
-    titulo: 'Santo Espíritu Ven',
-    artista: 'Barak',
-    tono: 'Dm (Re Menor)',
+    id: 'himno-3',
+    titulo: 'Castillo Fuerte Es Nuestro Dios',
+    artista: 'Martín Lutero (Himno Tradicional)',
+    tono: 'C (Do Mayor)',
+    tiempo: '84 BPM - 4/4',
+    categoria: 'Júbilo',
+    letra: `Castillo fuerte es nuestro Dios
+Defensa y buen escudo
+Con Su poder nos librará
+En todo trance agudo
+Con furia y con afán
+Acósanos Satán
+Por armas deja ver
+Astucia y gran poder
+Cual él no hay en la tierra
+
+Nuestro valor es nada aquí
+Con él todo es perdido
+Mas con nosotros luchará
+De Dios el Escogido
+¿Sabéis quién es? Jesús
+El que venció en la cruz
+Señor de Sabaoth
+Y pues Él solo es Dios
+Él triunfa en la batalla
+
+Aunque estén demonios mil
+Prontos a devorarnos
+No temeremos, porque Dios
+Sabrá cómo ampararnos
+¡Que muestre su vigor
+Satán, y su furor!
+Dañarnos no podrá
+Pues condenado es ya
+Por la Palabra Santa
+
+Esa palabra del Señor
+Que el mundo no apetece
+Por el Espíritu de Dios
+Muy firme permanece
+Nos pueden despojar
+De bienes, nombre, hogar
+El cuerpo destruir
+Mas siempre ha de existir
+De Dios el Reino eterno`,
+  },
+  {
+    id: 'himno-4',
+    titulo: 'En La Cruz',
+    artista: 'Isaac Watts (Himno Tradicional)',
+    tono: 'E (Mi Mayor)',
+    tiempo: '78 BPM - 4/4',
+    categoria: 'Adoración',
+    letra: `Con pena amarga fui a Jesús
+Mostréle mi dolor
+Perdido, errante, vi su luz
+Bendíjome en Su amor
+
+En la cruz, en la cruz
+Do primero vi la luz
+Y las manchas de mi alma yo lavé
+Fue allí por fe do vi a Jesús
+Y siempre feliz con Él seré
+
+Sobre una cruz mi buen Jesús
+Su sangre derramó
+Por este pobre pecador
+A quien así salvó
+
+Venció la muerte con poder
+Y al cielo se exaltó
+Confiar en Él es mi placer
+Morir no temo yo
+
+Aunque Él se fue solo no estoy
+Mandó al Consolador
+Divino Espíritu que hoy
+Me da perfecto amor`,
+  },
+  {
+    id: 'himno-5',
+    titulo: '¡Oh, Qué Amigo Nos Es Cristo!',
+    artista: 'Joseph M. Scriven (Himno Tradicional)',
+    tono: 'F (Fa Mayor)',
+    tiempo: '76 BPM - 4/4',
+    categoria: 'Adoración',
+    letra: `¡Oh, qué amigo nos es Cristo!
+Él llevó nuestro dolor
+Y nos manda que llevemos
+Todo a Dios en oración
+¿Vive el hombre desprovisto
+De paz, gozo y santo amor?
+Esto es porque no llevamos
+Todo a Dios en oración
+
+¿Vives débil y cargado
+De cuidados y temor?
+A Jesús, refugio eterno
+Dile todo en oración
+¿Te desprecian tus amigos?
+Cuéntaselo en oración
+En Sus brazos de amor tierno
+Paz tendrá tu corazón
+
+Jesucristo es nuestro amigo
+De esto pruebas Él nos dio
+Al sufrir el cruel castigo
+Que el culpable mereció
+Y Su pueblo redimido
+Hallará seguridad
+Fiando en este amigo eterno
+Y esperando en Su bondad`,
+  },
+  {
+    id: 'himno-6',
+    titulo: 'Cerca de Ti, Señor',
+    artista: 'Sarah Flower Adams (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
     tiempo: '68 BPM - 4/4',
     categoria: 'Adoración',
-    letra: `Santo Espíritu ven
-Llena este lugar
-Con Tu presencia y poder
-Santo Espíritu ven
+    letra: `Cerca de Ti, Señor, quiero morar
+Tu grande, tierno amor quiero gozar
+Llena mi pobre ser, limpia mi corazón
+Hazme Tu rostro ver en comunión
 
-Ven y toma Tu lugar
-Aquí queremos adorar
-Tu gloria queremos ver
-Santo Espíritu ven`,
+Pasos inciertos doy, el sol se va
+Mas si contigo estoy, no temo ya
+Himnos de gratitud fervoroso cantaré
+Y fiel a Ti, Señor, siempre seré
+
+Día feliz veré creyendo en Ti
+En que yo habitaré cerca de Ti
+Mi voz alabará Tu dulce nombre allí
+Y mi alma gozará cerca de Ti`,
+  },
+  {
+    id: 'himno-7',
+    titulo: 'Hay Poder en Jesús',
+    artista: 'Lewis E. Jones (Himno Tradicional)',
+    tono: 'Bb (Si Bemol)',
+    tiempo: '116 BPM - 4/4',
+    categoria: 'Júbilo',
+    letra: `¿Quieres ser salvo de toda maldad?
+Tan solo hay poder en mi Jesús
+¿Quieres vivir y gozar santidad?
+Tan solo hay poder en Jesús
+
+Hay poder, poder, sin igual poder
+En Jesús quien murió
+Hay poder, poder, sin igual poder
+En la sangre que Él vertió
+
+¿Quieres ser libre de orgullo y pasión?
+Tan solo hay poder en mi Jesús
+¿Quieres vencer toda cruel tentación?
+Tan solo hay poder en Jesús
+
+¿Quieres servir a tu Rey y Señor?
+Tan solo hay poder en mi Jesús
+Ven, y ser salvo podrás en Su amor
+Tan solo hay poder en Jesús`,
+  },
+  {
+    id: 'himno-8',
+    titulo: 'Firmes y Adelante',
+    artista: 'Sabine Baring-Gould (Himno Tradicional)',
+    tono: 'Eb (Mi Bemol)',
+    tiempo: '112 BPM - 4/4',
+    categoria: 'Júbilo',
+    letra: `Firmes y adelante, huestes de la fe
+Sin temor alguno, que Jesús nos ve
+Jefe soberano, Cristo al frente va
+Y la regia enseña tremolando está
+
+Firmes y adelante, huestes de la fe
+Sin temor alguno, que Jesús nos ve
+
+Al sagrado nombre de nuestro Adalid
+Tiembla el enemigo y huye de la lid
+Nuestra es la victoria, dad a Dios loor
+Y óigalo el averno lleno de pavor
+
+Muévese potente la Iglesia de Dios
+De los ya gloriosos marchamos en pos
+Somos solo un cuerpo, y uno es el Señor
+Una la esperanza y uno nuestro amor
+
+Tronos y coronas pueden perecer
+De Jesús la Iglesia constante ha de ser
+Nada en contra suya prevalecerá
+Porque la promesa nunca faltará`,
+  },
+  {
+    id: 'himno-9',
+    titulo: 'A Dios Sea La Gloria',
+    artista: 'Fanny Crosby (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '96 BPM - 3/4',
+    categoria: 'Júbilo',
+    letra: `A Dios sea la gloria por lo que Él hizo
+Con Su sangre me ha limpiado, Su poder me salvó
+A Dios sea la gloria por lo que Él hizo
+Con Su sangre me ha limpiado, Su poder me salvó
+
+¡Alabad al Señor! ¡Que la tierra oiga Su voz!
+¡Alabad al Señor! ¡Que el pueblo se goce en Dios!
+Venid al Padre por medio de Jesús el Hijo
+Y dadle la gloria por lo grande que hizo Él
+
+Oh, perfecta redención, compra de sangre de Dios
+Para cada creyente la promesa de Dios
+El más vil pecador que verdaderamente cree
+En aquel mismo instante de Jesús perdón recibe
+
+Grandes cosas Él nos ha enseñado, grandes cosas Él hizo
+Y grande nuestro gozo por medio de Jesús
+Mas más puro, y más alto, y más grande será
+Nuestro asombro, nuestro gozo, cuando veamos a Jesús`,
+  },
+  {
+    id: 'himno-10',
+    titulo: 'Roca de la Eternidad',
+    artista: 'Augustus Toplady (Himno Tradicional)',
+    tono: 'Bb (Si Bemol)',
+    tiempo: '72 BPM - 3/4',
+    categoria: 'Adoración',
+    letra: `Roca de la eternidad
+Fuiste abierta para mí
+Sé mi escondedero fiel
+Solo encuentro paz en Ti
+Rico, limpio manantial
+En el cual lavado fui
+
+Aunque fuese siempre fiel
+Aunque llore sin cesar
+Del pecado no podré
+Justificación lograr
+Solo en Ti teniendo fe
+Deuda tal podré pagar
+
+Mientras tenga que vivir
+Mi último suspiro al dar
+Cuando vaya a responder
+En Tu augusto tribunal
+Sé mi escondedero fiel
+Roca de la eternidad`,
+  },
+  {
+    id: 'himno-11',
+    titulo: 'En Jesucristo, Mártir de Paz',
+    artista: 'Joseph H. Gilmore (Himno Tradicional)',
+    tono: 'D (Re Mayor)',
+    tiempo: '80 BPM - 4/4',
+    categoria: 'Adoración',
+    letra: `En Jesucristo, mártir de paz
+En horas negras de tempestad
+Hallan las almas dulce solaz
+Grato consuelo, felicidad
+
+Gloria cantemos al Redentor
+Que por nosotros quiso morir
+Y que la gracia del Salvador
+Siempre dirija nuestro vivir
+
+En nuestras luchas, en el dolor
+En tristes horas de tentación
+Calma le infunde santo vigor
+Nuevos alientos al corazón
+
+Cuando en la lucha falta la fe
+Y el alma siente desfallecer
+Cristo nos dice: Yo os saldré
+Y siempre ayudaos he de ofrecer`,
+  },
+  {
+    id: 'himno-12',
+    titulo: 'Salvador, a Ti Me Rindo',
+    artista: 'Judson W. Van DeVenter (Himno Tradicional)',
+    tono: 'D (Re Mayor)',
+    tiempo: '74 BPM - 4/4',
+    categoria: 'Adoración',
+    letra: `Salvador, a Ti me rindo
+Obedezco solo a Ti
+Mi guiador, mi fortaleza
+Todo encuentro, oh Cristo, en Ti
+
+Yo me rindo a Ti
+Yo me rindo a Ti
+Todo a Cristo, yo me entrego
+Quiero serle fiel
+
+Te confiesa su delito
+Mi contrito corazón
+Oye, oh Cristo, mi plegaria
+Quiero en Ti tener perdón
+
+A Tus pies yo deposito
+Mi riqueza, mi placer
+Que Tu Espíritu me llene
+Y de Ti sienta el poder
+
+¡Oh, qué gozo encuentro en Cristo!
+¡Cuánta paz a mi alma da!
+Yo a Su causa me consagro
+Y Su amor mi amor será`,
+  },
+  {
+    id: 'himno-13',
+    titulo: 'Bellas Palabras de Vida',
+    artista: 'Philip P. Bliss (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '92 BPM - 6/8',
+    categoria: 'Júbilo',
+    letra: `¡Oh, cantádmelas otra vez!
+Bellas palabras de vida
+Hallo en ellas mi gozo y luz
+Bellas palabras de vida
+Sí, de luz y vida
+Son sostén y guía
+
+¡Qué bellas son, qué bellas son!
+Bellas palabras de vida
+¡Qué bellas son, qué bellas son!
+Bellas palabras de vida
+
+Jesucristo a todos da
+Bellas palabras de vida
+Oye su dulce voz, mortal
+Bellas palabras de vida
+Bondadoso te salva
+Y al cielo te llama
+
+Grato el cántico sonará
+Bellas palabras de vida
+Tus pecados perdonará
+Bellas palabras de vida
+Sí, de luz y vida
+Son sostén y guía`,
+  },
+  {
+    id: 'himno-14',
+    titulo: 'Tentado, No Cedas',
+    artista: 'Horatio R. Palmer (Himno Tradicional)',
+    tono: 'Bb (Si Bemol)',
+    tiempo: '104 BPM - 4/4',
+    categoria: 'Júbilo',
+    letra: `Tentado, no cedas; ceder es pecar
+Más fácil sería luchando triunfar
+¡Valor!, pues, resuelto, domina tu mal
+Dios puede librarte de asalto mortal
+
+En Jesús, pues, confía
+En Sus brazos tu alma
+Hallará dulce calma
+Él te hará vencedor
+
+Evita el pecado, procura agradar
+A Dios, a quien debes por siempre ensalzar
+No manche tus labios impúdica voz
+Preserva tu vida de ofensas a Dios
+
+Amante, benigno y enérgico sé
+En Cristo ten siempre indómita fe
+Verás que las fuerzas del mal vencerás
+Y en Cristo la palma de triunfo tendrás`,
+  },
+  {
+    id: 'himno-15',
+    titulo: 'Sembraré La Simiente Preciosa',
+    artista: 'Knowles Shaw (Himno Tradicional)',
+    tono: 'C (Do Mayor)',
+    tiempo: '112 BPM - 4/4',
+    categoria: 'Júbilo',
+    letra: `Sembraré la simiente preciosa
+Del glorioso evangelio de amor
+Sembraré, sembraré mientras viva
+Dejaré el resultado al Señor
+
+Sembraré, sembraré
+Mientras viva, simiente de amor
+Segaré, segaré
+Al hallarme en la casa de Dios
+
+Sembraré en corazones sensibles
+La doctrina del Dios de perdón
+Sembraré, sembraré mientras viva
+Dejaré el resultado al Señor
+
+Sembraré en corazones de mármol
+La bendita palabra de Dios
+Sembraré, sembraré mientras viva
+Dejaré el resultado al Señor`,
+  },
+  {
+    id: 'himno-16',
+    titulo: 'Te Loamos, Oh Dios',
+    artista: 'William P. Mackay (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '108 BPM - 3/4',
+    categoria: 'Júbilo',
+    letra: `Te loamos, oh Dios, con unánime voz
+Pues en Cristo Tu Hijo nos diste perdón
+
+¡Aleluya! Te alabamos, ¡cuán grande es Tu amor!
+¡Aleluya! Te adoramos, bendito Señor
+
+Te loamos, Jesús, quien Tu trono de luz
+Has dejado por darnos salud en la cruz
+
+Te damos loor, santo Consolador
+Que nos llenas de gozo y santo valor
+
+Unidos load a la gran Trinidad
+Que es la fuente de gracia, virtud y verdad`,
+  },
+  {
+    id: 'himno-17',
+    titulo: 'Oh, Cuánto Amo a Cristo',
+    artista: 'Frederick Whitfield (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '86 BPM - 6/8',
+    categoria: 'Especial',
+    letra: `Es Cristo quien por mí murió
+Mis culpas por borrar
+¡Cuán grandes penas Él sufrió
+Mi alma al rescatar!
+
+¡Oh, cuánto amo a Cristo!
+¡Oh, cuánto amo a Cristo!
+¡Oh, cuánto amo a Cristo!
+Porque antes me amó
+
+Su sangre Él derramó por mí
+Mi culpa así limpió
+¡Qué inmenso amor mostróme allí
+Cuando en la cruz murió!
+
+Con gozo siempre cantaré
+Su grande y tierno amor
+Y en Su presencia viviré
+Loando al Salvador`,
+  },
+  {
+    id: 'himno-18',
+    titulo: 'Nítido Rayo Por Cristo',
+    artista: 'Nellie Talbot (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '104 BPM - 6/8',
+    categoria: 'Especial',
+    letra: `Nítido rayo por Cristo
+Yo quiero siempre ser
+En todo quiero agradarle
+Y hacerlo con placer
+
+Un nítido rayo, nítido rayo por Cristo
+Un nítido rayo, nítido rayo seré
+
+A Cristo quiero acercarme
+En mi temprana edad
+Por siempre quiero amarle
+Y hacer Su voluntad
+
+Nítido rayo por Cristo
+Seré en mi juventud
+Llevando a otros la nueva
+De paz, de amor y luz`,
+  },
+  {
+    id: 'himno-19',
+    titulo: 'Venid, Fieles Todos',
+    artista: 'John Francis Wade (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '92 BPM - 4/4',
+    categoria: 'Especial',
+    letra: `Venid, fieles todos, a Belén marchemos
+De gozo triunfantes, henchidos de amor
+Y al Rey de los cielos humildes veremos
+
+Venid, adoremos
+Venid, adoremos
+Venid, adoremos a Cristo el Señor
+
+En pobre pesebre yace reclinado
+Al hombre ofreciendo eternal salvación
+El santo Mesías, el Verbo humanado
+
+Cantad jubilosas, celestes criaturas
+Resuenen los cielos con vuestra canción
+Al Dios bondadoso, gloria en las alturas`,
+  },
+  {
+    id: 'himno-20',
+    titulo: 'Noche de Paz',
+    artista: 'Joseph Mohr (Himno Tradicional)',
+    tono: 'Bb (Si Bemol)',
+    tiempo: '66 BPM - 6/8',
+    categoria: 'Especial',
+    letra: `Noche de paz, noche de amor
+Todo duerme en derredor
+Entre los astros que esparcen su luz
+Bella anunciando al niño Jesús
+Brilla la estrella de paz
+Brilla la estrella de paz
+
+Noche de paz, noche de amor
+Oye humilde el fiel pastor
+Coros celestes que anuncian salud
+Gracias y glorias en gran plenitud
+Por nuestro buen Redentor
+Por nuestro buen Redentor
+
+Noche de paz, noche de amor
+Ved qué bello resplandor
+Luce en el rostro del niño Jesús
+En el pesebre, del mundo la luz
+Astro de eterno fulgor
+Astro de eterno fulgor`,
+  },
+  {
+    id: 'himno-21',
+    titulo: 'Día en Día',
+    artista: 'Lina Sandell (Himno Tradicional)',
+    tono: 'Eb (Mi Bemol)',
+    tiempo: '74 BPM - 4/4',
+    categoria: 'Especial',
+    letra: `Día en día Cristo está conmigo
+Me consuela en medio del dolor
+Pues confiando en Su poder eterno
+No me afano ni tendré temor
+Sobrepuja todo entendimiento
+La perfecta paz del Salvador
+En Su amor tan grande e infinito
+Siempre me dará lo que es mejor
+
+Día en día Cristo me acompaña
+Y me brinda dulce comunión
+Todos mis cuidados Él los lleva
+Y le entrega paz al corazón
+No hay medida del amor supremo
+De mi bondadoso y fiel Pastor
+Él me da las fuerzas cada día
+Y me guarda en Su divino amor
+
+Oh Señor, ayúdame este día
+A vivir muy cerca de Tu cruz
+Que Tus promesas sean mi alegría
+Y camine siempre en Tu luz
+Cuando venga el tiempo de la prueba
+Dame fe, paciencia y valor
+Hasta que en Tu gloria yo Te vea
+Cara a cara, mi buen Salvador`,
+  },
+  {
+    id: 'himno-22',
+    titulo: 'Puedo Oír La Voz de Cristo',
+    artista: 'Edward W. Blandy (Himno Tradicional)',
+    tono: 'F (Fa Mayor)',
+    tiempo: '82 BPM - 4/4',
+    categoria: 'Adoración',
+    letra: `Puedo oír la voz de Cristo
+Tiernamente llamando está
+Trae tu cruz y ven en pos de Mí
+Sigue siempre en pos de Mí
+
+Seguiré do Tú me guíes
+Seguiré do Tú me guíes
+Seguiré do Tú me guíes
+Dondequiera, oh Cristo, iré
+
+Yo iré por el sendero
+Que el Señor trazó por mí
+Con Su ayuda y Su consuelo
+Seguiré hasta el fin
+
+Dame gracia y fortaleza
+Para hacer Tu voluntad
+En la vida o en la muerte
+Dame entera fidelidad`,
+  },
+  {
+    id: 'himno-23',
+    titulo: 'Soy Yo Soldado de Jesús',
+    artista: 'Isaac Watts (Himno Tradicional)',
+    tono: 'G (Sol Mayor)',
+    tiempo: '96 BPM - 3/4',
+    categoria: 'Júbilo',
+    letra: `¿Soy yo soldado de Jesús
+Y siervo del Señor?
+¿Temeré llevar Su cruz
+Sufriendo por Su amor?
+
+Después de la batalla nos coronará
+Dios nos coronará, Dios nos coronará
+Después de la batalla nos coronará
+En aquella santa Sion
+
+Lucharon otros por la fe
+¿Cobarde habré de ser?
+Por mi Señor yo lucharé
+Confiando en Su poder
+
+Es menester que sea fiel
+Que nunca vuelva atrás
+Que siga siempre en pos de Él
+Y me guiará en paz`,
+  },
+  {
+    id: 'himno-24',
+    titulo: 'Hubo Quien Por Mis Culpas Muriera',
+    artista: 'Himno Tradicional',
+    tono: 'G (Sol Mayor)',
+    tiempo: '78 BPM - 3/4',
+    categoria: 'Especial',
+    letra: `Hubo quien por mis culpas muriera en la cruz
+Aun indigno y vil como soy
+Soy feliz, pues Su sangre vertió mi Jesús
+Y con ella mis culpas borró
+
+Mis pecados llevó en la cruz do murió
+El sublime, el tierno Jesús
+Los desprecios sufrió y mi alma salvó
+Él cambió mis tinieblas en luz
+
+Él es tierno y amante cual nadie lo fue
+Pues convierte al infiel corazón
+Y por esa paciencia y ternura yo sé
+Que soy libre de condenación
+
+Es mi anhelo constante a Cristo seguir
+Mi camino Su ejemplo marcó
+Y por darme la vida Él quiso morir
+En Su cruz mi pecado clavó`,
   },
 ];
