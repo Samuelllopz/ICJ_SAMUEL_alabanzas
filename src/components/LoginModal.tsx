@@ -42,10 +42,15 @@ const LoginModal: React.FC<LoginModalProps> = ({ onClose }) => {
         </p>
 
         <form onSubmit={handleSubmit} className="modal-form">
-          <label>
+          <label htmlFor="alabanzas-username">
             Usuario
             <input
+              id="alabanzas-username"
+              name="username"
               type="text"
+              autoComplete="username"
+              spellCheck={false}
+              autoCapitalize="none"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               placeholder="admin"
@@ -54,10 +59,13 @@ const LoginModal: React.FC<LoginModalProps> = ({ onClose }) => {
             />
           </label>
 
-          <label>
+          <label htmlFor="alabanzas-password">
             Contraseña
             <input
+              id="alabanzas-password"
+              name="password"
               type="password"
+              autoComplete="current-password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"

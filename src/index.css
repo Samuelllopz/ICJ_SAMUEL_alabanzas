@@ -1,5 +1,6 @@
 /* ===== Variables de Tema - Claro Ministerial (Predeterminado) ===== */
 :root {
+  color-scheme: light dark;
   --bg-primary: #f7f7f5;
   --bg-secondary: #ffffff;
   --bg-card: #ffffff;
@@ -27,6 +28,7 @@
 
 /* ===== Tema Oscuro (Opcional para cabina con poca luz) ===== */
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg-primary: #0f141c;
   --bg-secondary: #161d28;
   --bg-card: #1b2432;
@@ -59,6 +61,12 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+[data-theme="dark"] html {
+  scrollbar-color: #334155 transparent;
 }
 
 body {
@@ -95,20 +103,26 @@ select {
   outline-offset: 2px;
 }
 
-::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
-}
+@supports not (scrollbar-color: auto) {
+  html {
+    scrollbar-width: auto;
+  }
 
-::-webkit-scrollbar-track {
-  background: transparent;
-}
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
 
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
-}
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
 
-[data-theme="dark"] ::-webkit-scrollbar-thumb {
-  background: #334155;
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+
+  [data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: #334155;
+  }
 }
