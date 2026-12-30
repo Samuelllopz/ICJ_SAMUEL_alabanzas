@@ -11,7 +11,7 @@ export const supabase = createClient(supabaseUrl, supabaseAnonKey);
 export const isSupabaseConfigured = Boolean(supabaseUrl && supabaseAnonKey);
 
 export const MULTIMEDIA_HOME_URL =
-  import.meta.env.VITE_MULTIMEDIA_URL || 'https://icj-samuel.vercel.app';
+  import.meta.env.VITE_MULTIMEDIA_URL || 'https://icjministerio-multimedia.vercel.app';
 
 /**
  * Devuelve la URL exacta del sitio ICJ Multimedia:
