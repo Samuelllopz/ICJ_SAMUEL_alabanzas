@@ -36,6 +36,16 @@
   justify-content: center;
 }
 
+.brand-logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid var(--divider);
+  flex-shrink: 0;
+}
+
 .brand-titles {
   display: flex;
   flex-direction: column;

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookOpen, ArrowLeft, Sun, Moon, ShieldCheck, LogOut, User } from 'lucide-react';
+import { ArrowLeft, Sun, Moon, ShieldCheck, LogOut, User } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { useAuth } from '../context/AuthContext';
 import { getMultimediaReturnUrl } from '../lib/supabaseClient';
@@ -16,9 +16,11 @@ const Navbar: React.FC = () => {
       <header className="alabanzas-navbar">
         <div className="alabanzas-navbar-inner">
           <div className="alabanzas-brand">
-            <div className="brand-badge-icon">
-              <BookOpen size={20} />
-            </div>
+            <img
+              src="/logo-icj-media.jpg"
+              alt="ICJ Media Josué Santa Ana TV"
+              className="brand-logo-img"
+            />
             <div className="brand-titles">
               <span className="brand-main">
                 Libro de <span className="brand-accent">Alabanzas</span>
